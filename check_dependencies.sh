@@ -119,11 +119,11 @@ check_yarn_lock() {
         # Look for the package in yarn.lock
         found_version=""
         
-        # Yarn.lock format: "package-name@version", "package-name@^version", etc.
+        # Yarn.lock format: "package-name@version", "package-name@^version", etc. (without quotes in the line start)
         # Look for version: line after the package name
-        if grep -q "^\"$package@" "$file" 2>/dev/null; then
+        if grep -q "^$package@" "$file" 2>/dev/null; then
             # Get the version from the next few lines after finding the package
-            found_version=$(grep -A 5 "^\"$package@" "$file" 2>/dev/null | grep "^\s*version:" | head -1 | sed 's/.*version: *"\([^"]*\)".*/\1/')
+            found_version=$(grep -A 5 "^$package@" "$file" 2>/dev/null | grep "^  version" | head -1 | sed 's/.*version *"\([^"]*\)".*/\1/')
         fi
         
         if [[ -n "$found_version" ]]; then
