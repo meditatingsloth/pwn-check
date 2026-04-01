@@ -8,6 +8,10 @@ Disclosure from the maintainer of these packages:
 
 https://news.ycombinator.com/item?id=45169794
 
+Additional compromised versions (axios, plain-crypto-js) identified via:
+
+https://x.com/feross/status/2038807290422370479
+
 ## Features
 
 - ✅ Supports multiple lock file formats:
@@ -15,7 +19,7 @@ https://news.ycombinator.com/item?id=45169794
   - `package-lock.json`
   - `yarn.lock`
 - 🎨 Color-coded output for easy identification
-- 📋 Checks for 18 specific dependency versions
+- 📋 Checks for 21 specific dependency entries
 - 🔍 Single directory checking (`check_dependencies.sh`)
 - 🌲 Recursive directory tree scanning (`recursive_check.sh`)
 - 🚫 Automatic exclusion of `node_modules` directories
@@ -108,6 +112,9 @@ The script checks for these specific versions:
 - chalk 5.6.1
 - debug 4.4.2
 - ansi-styles 6.2.2
+- axios 1.14.1
+- axios 0.30.4
+- plain-crypto-js (any version)
 
 ## Example Output
 

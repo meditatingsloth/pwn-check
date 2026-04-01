@@ -39,6 +39,9 @@ DEPENDENCIES=(
     "chalk:5.6.1"
     "debug:4.4.2"
     "ansi-styles:6.2.2"
+    "axios:1.14.1"
+    "axios:0.30.4"
+    "plain-crypto-js:*"
 )
 
 # Function to check pnpm-lock.yaml
@@ -68,7 +71,9 @@ check_pnpm_lock() {
         fi
         
         if [[ -n "$found_version" ]]; then
-            if [[ "$found_version" == "$target_version" ]]; then
+            if [[ "$target_version" == "*" ]]; then
+                echo -e "${RED}✗ $package: $found_version (any version is vulnerable)${NC}"
+            elif [[ "$found_version" == "$target_version" ]]; then
                 echo -e "${RED}✗ $package: $found_version (matches target version - potentially vulnerable)${NC}"
             else
                 echo -e "${GREEN}✓ $package: $found_version (safe version)${NC}"
@@ -97,7 +102,9 @@ check_package_lock() {
         fi
         
         if [[ -n "$found_version" && "$found_version" != "null" ]]; then
-            if [[ "$found_version" == "$target_version" ]]; then
+            if [[ "$target_version" == "*" ]]; then
+                echo -e "${RED}✗ $package: $found_version (any version is vulnerable)${NC}"
+            elif [[ "$found_version" == "$target_version" ]]; then
                 echo -e "${RED}✗ $package: $found_version (matches target version - potentially vulnerable)${NC}"
             else
                 echo -e "${GREEN}✓ $package: $found_version (safe version)${NC}"
@@ -127,7 +134,9 @@ check_yarn_lock() {
         fi
         
         if [[ -n "$found_version" ]]; then
-            if [[ "$found_version" == "$target_version" ]]; then
+            if [[ "$target_version" == "*" ]]; then
+                echo -e "${RED}✗ $package: $found_version (any version is vulnerable)${NC}"
+            elif [[ "$found_version" == "$target_version" ]]; then
                 echo -e "${RED}✗ $package: $found_version (matches target version - potentially vulnerable)${NC}"
             else
                 echo -e "${GREEN}✓ $package: $found_version (safe version)${NC}"

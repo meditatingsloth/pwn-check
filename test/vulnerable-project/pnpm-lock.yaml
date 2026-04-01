@@ -189,6 +189,24 @@ packages:
       supports-color: 10.2.1
     dev: false
 
+  /axios@1.14.1:
+    resolution:
+      {
+        integrity: sha512-FpJriTv+MFDxHsOl6wEGnEm0K5GFBRv5hZJheMqjNBOzU7XOYDGXzM0vBdqAqk5FdAU3xwJqLaEMrhAqSfWfA==,
+      }
+    dependencies:
+      follow-redirects: 1.15.6
+      form-data: 4.0.0
+      proxy-from-env: 1.1.0
+    dev: false
+
+  /plain-crypto-js@1.0.0:
+    resolution:
+      {
+        integrity: sha512-FFPLcIxYb3VIZOOR9TKFzQHkwk4KfU8KRXGRdvHTjJKnzEqPHsqMjq0rH5nFoBgagKzBh0iUxOR1sK2FmKPjQ==,
+      }
+    dev: false
+
   /wrap-ansi@9.0.1:
     resolution:
       {

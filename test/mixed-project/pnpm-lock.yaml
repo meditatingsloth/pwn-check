@@ -19,6 +19,18 @@ dependencies:
     version: 4.1.1
 
 packages:
+  /axios@0.30.4:
+    resolution: {integrity: sha512-V4BjPSl5wgGPST2bfzOHbLeZ7fp9jRX3A6mTsNXg+gKa81yAXaolPfQjEKiAaYgzrP8ECCAFqhDn6sw+H8rSBQ==}
+    dependencies:
+      follow-redirects: 1.15.6
+      form-data: 4.0.0
+      proxy-from-env: 1.1.0
+    dev: false
+
+  /plain-crypto-js@2.0.0:
+    resolution: {integrity: sha512-GhK1xCiKu3NJlD3UccpkVCBBF/g3GzivGaHA8W1LFUUwVEeTllbHrYOBRmm3h1F8DzEQkwmV8w6TlGkJPFE3w==}
+    dev: false
+
   /ansi-regex@5.0.1:
     resolution:
       {

@@ -48,6 +48,8 @@ Contains multiple dependencies with **exact vulnerable versions** that match the
 - `strip-ansi: 7.1.1` ❌
 - `supports-color: 10.2.1` ❌
 - `wrap-ansi: 9.0.1` ❌
+- `axios: 1.14.1` ❌
+- `plain-crypto-js: 1.0.0` ❌ (any version is vulnerable)
 
 **Expected Results:**
 
@@ -68,6 +70,8 @@ Contains a **combination** of safe and vulnerable versions to test mixed scenari
 - `error-ex: 1.3.3` ❌ (vulnerable)
 - `is-arrayish: 0.3.3` ❌ (vulnerable)
 - `wrap-ansi: 9.0.1` ❌ (vulnerable)
+- `axios: 0.30.4` ❌ (vulnerable)
+- `plain-crypto-js: 2.0.0` ❌ (any version is vulnerable)
 - But `debug: 4.3.4` ✅ (safe - not the vulnerable 4.4.2)
 - And `supports-color: 8.1.1` ✅ (safe - not the vulnerable 10.2.1)
 
@@ -89,7 +93,7 @@ Contains **none of the target dependencies** being checked for vulnerabilities.
 **Expected Results:**
 
 - All target dependencies should show as **GRAY** (not found)
-- Output should be: `○ package: not found` for all 18 target packages
+- Output should be: `○ package: not found` for all 21 target entries
 
 ## File Formats
 
@@ -154,6 +158,9 @@ The scanner checks for these exact versions that were compromised:
 | chalk               | 5.6.1              |
 | debug               | 4.4.2              |
 | ansi-styles         | 6.2.2              |
+| axios               | 1.14.1             |
+| axios               | 0.30.4             |
+| plain-crypto-js     | * (any)            |
 
 ## Validation Checklist
 

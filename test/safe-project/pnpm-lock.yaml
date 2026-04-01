@@ -17,6 +17,14 @@ dependencies:
 
 packages:
 
+  /axios@1.7.2:
+    resolution: {integrity: sha512-B+hQpfxyMnWENxbWnLOL+LD6n3Ky2jnWOYK8AZ+u/NU1tBbFrgdVfPxBjjmWIGnbMITJKYnoPUzMMKPgiAA+pw==}
+    dependencies:
+      follow-redirects: 1.15.6
+      form-data: 4.0.0
+      proxy-from-env: 1.1.0
+    dev: false
+
   /ansi-styles@6.2.1:
     resolution: {integrity: sha512-bN798gFfQX+viw3R7yrGWRqnrN2oRkEkUjjl4JNn4E8GxxbjtG3FbrEIIY3l8/hrwUwIeCZvi4QuOTP4MErVug==}
     engines: {node: '>=12'}
